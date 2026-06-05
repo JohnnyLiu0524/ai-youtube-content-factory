@@ -1,0 +1,61 @@
+shot_id,asset_name,asset_type,source,license_status,file_path,usage_note,copyright_risk,done
+1,Slow archival rocket assembly or rocket on pad.,Video/image,NASA Image and Video Library,pending,,"Cold open, no channel intro.",low,no
+2,"Close-up montage of engines, tanks, gantry, inspection.",Video/image,NASA official media,pending,,Add subtle mechanical sound design only if licensed/self-made.,low,no
+3,"Simple self-made graphic: rocket stages separate, first stage falls away.",Motion graphic,Self-made chart/animation,pending,,Keep labels minimal.,low,no
+4,Falcon 9-style booster landing shot or clean technical animation.,Video/animation,SpaceX official if terms allow; self-made animation fallback,pending,,Use official clip only after license/terms check.,medium,no
+5,"Freeze frame of landing, overlay line: ""Not the real disruption.""",Graphic/video,Self-made over licensed/approved visual,pending,,Turn visual from spectacle to analysis.,medium,no
+6,Loop graphic: fail -> diagnose -> rebuild -> launch.,Motion graphic,Self-made,pending,,Establish recurring visual motif.,low,no
+7,Apollo launch/control room montage.,Video/image,NASA official media,pending,,Respectful tone.,low,no
+8,"Apollo, deep-space spacecraft, astronaut or probe visuals.",Video/image,NASA official media/Wikimedia Commons,pending,,Avoid implying every contractor built every mission.,low,no
+9,"Neutral collage of aerospace factories/launch infrastructure, no logos if possible.",Image/video,NASA/Wikimedia Commons/official public-domain sources,pending,,Prefer real public-domain images.,medium,no
+10,Diagram: government customer -> prime contractor -> suppliers -> reviews.,Motion graphic,Self-made,pending,,"Use calm, clear diagram.",low,no
+11,Expensive satellite/payload in clean room.,Image/video,NASA official media,pending,,Visualize why caution matters.,low,no
+12,"Scale graphic: assurance heavy, speed light.",Graphic,Self-made,pending,,Avoid villain framing.,low,no
+13,Split-screen: Old model vs New model.,Motion graphic,Self-made,pending,,This becomes the main structure visual.,low,no
+14,Sparse timeline begins: 2002 -> Falcon 1.,Chart,Self-made with verified data,pending,,Dates must be verified before final render.,low,no
+15,"Small startup-style rocket workshop illustration, restrained.",AI image,AI-generated,pending,,Use if real asset unavailable.,low,no
+16,Falcon 1 timeline card.,Chart,Self-made with verified data,pending,,Show attempts as neutral markers.,low,no
+17,"Timeline markers turn red, no explosion sensationalism.",Motion graphic,Self-made,pending,,Do not use dramatic crash footage.,low,no
+18,Root-cause analysis board animation.,Motion graphic/AI image,Self-made or AI,pending,,Keep it analytical.,low,no
+19,Build-test-redesign loop closes.,Motion graphic,Self-made,pending,,Repeat motif from shot 6.,low,no
+20,RatSat/Falcon 1 milestone card.,Chart/image,SpaceX official if allowed; self-made fallback,pending,,Verify SpaceX media terms; chart fallback is safest.,medium,no
+21,Timeline transitions into compounding curve.,Motion graphic,Self-made,pending,,Bridge into NASA.,low,no
+22,NASA logo-free shot of ISS/cargo context.,Image/video,NASA official media,pending,,"Use NASA visuals, avoid unnecessary logos.",low,no
+23,COTS/CRS timeline begins.,Chart,Self-made with NASA-sourced dates,pending,,Cite NASA in source notes.,low,no
+24,Milestone payment/checkpoint graphic.,Motion graphic,Self-made,pending,,"Show ""milestone"" not ""blank check.""",low,no
+25,Dragon/Falcon/NASA cargo visuals.,Image/video,NASA official media; SpaceX official if terms allow,pending,,NASA images preferred.,medium,no
+26,"Checklist graphic: hardware, milestones, missions.",Motion graphic,Self-made,pending,,Clear visual beat.,low,no
+27,"Thesis card: ""Not just better rockets. A different operating model.""",Graphic,Self-made,pending,,Make this a retention reset.,low,no
+28,"Four-part operating model: speed, integration, reuse, demand.",Motion graphic,Self-made,pending,,Use as chapter transition.,low,no
+29,Split graphic: supplier chain vs in-house loop.,Motion graphic,Self-made,pending,,Start vertical integration section.,low,no
+30,Chain of suppliers collapses into one factory loop.,Motion graphic,Self-made,pending,,Keep simple.,low,no
+31,Rocket engine/manufacturing floor visual.,Image/video/AI,NASA/SpaceX official if allowed; AI fallback,pending,,AI avoids logo/license issues.,medium,no
+32,Risk gauge: speed vs complexity.,Graphic,Self-made,pending,,Adds nuance.,low,no
+33,Feedback loop accelerates visually.,Motion graphic,Self-made,pending,,Quick animation.,low,no
+34,"Diagram: fewer handoffs, shorter path to change.",Motion graphic,Self-made,pending,,Make concept concrete.,low,no
+35,Stopwatch over build-test-redesign loop.,Graphic,Self-made,pending,,Transition to reuse.,low,no
+36,Expendable stage falls away in simple animation.,Motion graphic,Self-made,pending,,No exact cost numbers.,low,no
+37,One-use rocket flow: launch -> discard.,Motion graphic,Self-made,pending,,Visualize waste without overstatement.,low,no
+38,Reusable flow: launch -> land -> inspect -> fly.,Motion graphic,Self-made,pending,,This is a key explanatory shot.,low,no
+39,2015 landing milestone card with visual.,Chart/video/animation,SpaceX official if terms allow; self-made animation fallback,pending,,Verify date and rights.,medium,no
+40,"Landing visual pauses, question appears: ""Can it fly again?""",Graphic/video,Self-made over approved visual,pending,,Strong retention question.,medium,no
+41,SES-10 first reuse milestone card.,Chart,Self-made with verified data,pending,,Safest approach; no satellite footage needed.,low,no
+42,Demo -> operations arrow.,Motion graphic,Self-made,pending,,Bridge to cadence.,low,no
+43,Reuse loop connects to launch cadence chart.,Motion graphic,Self-made,pending,,Transition.,low,no
+44,Calendar fills with launch icons.,Motion graphic,Self-made,pending,,Keep fast and readable.,low,no
+45,Flywheel: launches -> data -> reliability -> reuse.,Motion graphic,Self-made,pending,,Core explanatory graphic.,low,no
+46,Telemetry/data overlay on rocket/factory loop.,Motion graphic/AI,Self-made or AI,pending,,Avoid fake readable data.,low,no
+47,Launch cadence chart placeholder.,Chart,Self-made with verified data from CSIS/SpaceX/FAA,pending,,Must verify data close to publish.,low,no
+48,"Demand stack: commercial, NASA, Starlink.",Chart,Self-made,pending,,"Use generic icons, not copyrighted logos.",low,no
+49,Simple analogy graphic: plane route network vs rocket missions.,Motion graphic,Self-made,pending,,Keep analogy short.,low,no
+50,Full flywheel completes and accelerates.,Motion graphic,Self-made,pending,,Build momentum.,low,no
+51,Factory/team/vehicle/recovery process quadrants.,Motion graphic,Self-made,pending,,Visualize operational learning.,low,no
+52,Two operating systems side by side.,Motion graphic,Self-made,pending,,"Balanced, no dunking.",low,no
+53,"Legacy model boxes: contracts, suppliers, assurance, revenue.",Graphic,Self-made,pending,,Avoid using company logos.,low,no
+54,Market-change graphic: old model vs reusable/cadence model.,Motion graphic,Self-made,pending,,Transition to final answer.,low,no
+55,Return to booster landing or animated landing silhouette.,Video/animation,SpaceX official if allowed; self-made fallback,pending,,Callback to hook.,medium,no
+56,"Three quick text beats: not talent, not obvious, not one landing.",Graphic,Self-made,pending,,Tight rhythm.,low,no
+57,"System map: NASA milestones, manufacturing, testing, reuse, demand, cadence.",Motion graphic,Self-made,pending,,Final synthesis.,low,no
+58,"Rocket at center, operating model orbiting around it.",Motion graphic,Self-made,pending,,Clean payoff visual.,low,no
+59,Feedback loop morphs into market leadership arrow.,Motion graphic,Self-made,pending,,Avoid hype.,low,no
+60,Quiet final shot: rocket ascent or factory lights fading.,Video/image/animation,NASA official or self-made animation,pending,,"Fade out, no copyrighted music.",low,no
